@@ -1,0 +1,15 @@
+*.har
+.env
+.env.*
+!.env.example
+local.properties
+*.jks
+*.keystore
+*.apk
+.gradle/
+**/build/
+.idea/
+__pycache__/
+.venv/
+captures/
+secrets/
