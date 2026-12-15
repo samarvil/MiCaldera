@@ -1,0 +1,11 @@
+# Plan de pruebas
+- [ ] Identificar modelo, CPU y firmware.
+- [ ] Verificar puerto Ethernet y cobertura.
+- [ ] Capturar consultas de lectura desde navegador.
+- [ ] Anonimizar capturas antes de compartir.
+- [ ] Validar estado y alarmas sin modificar parámetros.
+- [ ] Verificar recuperación del AP antes de migrar a LAN.
+- [ ] Validar conexión LAN y reserva DHCP.
+- [ ] Comparar datos de app con pantalla original.
+- [ ] Validar órdenes normales únicamente con supervisión presencial y condiciones seguras.
+- [ ] Verificar horarios y modos disponibles sin alterar protecciones.
